@@ -1,6 +1,6 @@
 context:
   name: md-tui
-  version: "0.12.0"
+  version: "0.13.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/henriklovhaug/${{ name }}/archive/v${{ version }}.tar.gz
-  sha256: 40b8f7e51e8949c32a23a18f35c418bf8a9a1434862980e118249079d15978ff
+  sha256: e7c8ca65f909a232ed7bd90335e04faf47025486abb2aaf395f1fbaadb174cce
 
 build:
   number: 0
